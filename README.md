@@ -1,0 +1,1 @@
+# crossfit-studio-registry
